@@ -3,7 +3,7 @@
 Relacyjna baza danych do dobierania win do potraw i potraw do win. Całość jest w języku polskim.
 
 > **Uwaga: projekt w trakcie weryfikacji.**
-> Dane nie zostały jeszcze w pełni sprawdzone. Opisy win, pochodzenie, ciekawostki i dopasowania mogą zawierać błędy. Traktuj je jako punkt wyjścia, a nie źródło fachowe.
+> Dane nie zostały jeszcze w pełni sprawdzone. Opisy win, pochodzenie, ciekawostki i dopasowania mogą zawierać błędy. Traktuj je jako punkt wyjścia, a nie źródło fachowe. Robił to Claude.
 
 ## Zawartość
 
@@ -16,8 +16,6 @@ Relacyjna baza danych do dobierania win do potraw i potraw do win. Całość jes
 - **Baza danych:** relacyjna baza z gotowymi kwerendami w Microsoft Access
 - **Excel:** te same dane w dwóch arkuszach, „Wina” i „Potrawy i wina”
 - **PDF:** arkusze wyeksportowane z Excela, wygodne do przeglądania i druku
-
-Plik ZIP zawiera dokładnie te same pliki co zwykły folder. Jest dla wygody, żeby można było pobrać wszystko naraz.
 
 ## Struktura bazy
 
@@ -86,4 +84,4 @@ W Microsoft Access zamiast `%` użyj `*`, zamiast `JOIN` wpisz `INNER JOIN`, a k
 
 ## Zgłaszanie błędów
 
-Jeśli zauważysz błąd lub masz propozycję wina albo potrawy, utwórz zgłoszenie w zakładce **Issues**.
+Jeśli zauważysz błąd (co jest możliwe patrząc że robiło to AI) lub masz propozycję wina albo potrawy, utwórz zgłoszenie w zakładce **Issues**.
